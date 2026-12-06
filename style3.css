@@ -1,0 +1,54 @@
+@import url('https://googleapis.com');
+@font-face {
+  font-family: 'Oswald';
+  src: url('Oswald-Regular.ttf') format('truetype');
+}
+h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+ul, ol, li {
+  font-family: 'Oswald', sans-serif;
+}
+.nav-list {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  gap: 40px;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+.header {
+  background-color: brown;
+  margin: 20px;
+  padding: 20px 0;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+.btn {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+main {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+img {
+  width: 400px;
+  border-radius: 16px;
+}
+.time {
+  font-size: 18px;
+  line-height: 1.5;
+  padding-left: 30px;
+}
+.time li {
+  margin-bottom: 12px;
+}
+.time strong {
+  color: brown;
+}
