@@ -33,3 +33,25 @@ img {
 button {
   font: inherit;
 }
+.header {
+  background-color: brown;
+  margin: 20px;
+  padding: 20px 0;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+.nav-list {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  gap: 40px;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+.btn {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}

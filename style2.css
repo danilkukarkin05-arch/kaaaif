@@ -9,35 +9,12 @@ h1, h2, h3, p {
 ul, ol, li {
   font-family: 'Oswald', sans-serif;
 }
-.nav-list {
-  display: flex;
-  flex-direction: row;
-  list-style-type: none;
-  gap: 40px;
-  justify-content: center;
-  padding: 0;
-  margin: 0;
-}
-.header {
-  background-color: brown;
-  margin: 20px;
-  padding: 20px 0;
-  border: 2px solid black;
-  border-radius: 20px;
-}
-.btn {
-  color: white;
-  text-decoration: none;
-  font-size: 20px;
-  font-weight: bold;
-}
 img {
   width: 400px;
   border-radius: 16px;
 }
 .main, .content {
-  margin-left: 20px;
-  padding: 20px;
+  padding: 20px 40px;
 }
 h1 {
   font-size: 40px;
@@ -57,4 +34,7 @@ p {
   font-size: 18px;
   margin-bottom: 16px;
   line-height: 1.6;
+}
+.about-list{
+  list-style-position:inside ;
 }

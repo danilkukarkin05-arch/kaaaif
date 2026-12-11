@@ -9,27 +9,7 @@ h1,h2,h3  {
 ul, ol, li {
   font-family: 'Oswald', sans-serif;
 }
-.nav-list {
-  display: flex;
-  flex-direction: row;
-  list-style-type: none;
-  gap: 40px;
-  justify-content: center;
-  padding: 0;
-  margin: 0;
-}.header {
-  background-color: brown;
-  margin: 20px;
-  padding: 20px 0;
-  border: 2px solid black;
-  border-radius: 20px;
-}
-.btn {
-  color: white;
-  text-decoration: none;
-  font-size: 20px;
-  font-weight: bold;
-}
+
 .main {
   margin: 20px;
 }
